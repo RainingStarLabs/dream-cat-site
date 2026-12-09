@@ -12,7 +12,6 @@
     :root {
       --midnight: #080C1A;
       --surface: #11182A;
-      --purple: #30243F;
       --silver: #C4CBE2;
       --silver-light: #E1E5F2;
       --white: #EAEAF5;
@@ -212,18 +211,12 @@
       background: var(--silver);
     }
 
+    /* GAME ARTWORK */
+
     .artwork {
-      display: flex;
-      align-items: center;
-      justify-content: center;
       width: 100%;
       aspect-ratio: 16 / 9;
-      background: linear-gradient(
-        145deg,
-        #252237 0%,
-        var(--purple) 60%,
-        #171D30 100%
-      );
+      background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 3px;
       overflow: hidden;
@@ -236,24 +229,7 @@
       object-fit: cover;
     }
 
-    .artwork-placeholder {
-      text-align: center;
-      color: #AAA2BC;
-    }
-
-    .artwork-placeholder .symbol {
-      margin-bottom: 18px;
-      font-size: 40px;
-      font-weight: 200;
-      opacity: 0.5;
-    }
-
-    .artwork-placeholder span {
-      display: block;
-      font-size: 10px;
-      letter-spacing: 4px;
-      text-transform: uppercase;
-    }
+    /* GAME INFORMATION */
 
     .game-information {
       margin-top: 42px;
@@ -358,6 +334,7 @@
         opacity: 0;
         transform: translateY(12px);
       }
+
       to {
         opacity: 1;
         transform: translateY(0);
@@ -442,6 +419,7 @@
   <div class="layout">
 
     <aside class="sidebar">
+
       <header class="brand">
         <h1>
           <img
@@ -450,13 +428,16 @@
             alt="Raining Star Labs"
           >
         </h1>
+
         <p>Independent Game Studio</p>
       </header>
 
       <nav aria-label="Our games">
+
         <div class="sidebar-label">Our Games</div>
 
         <div class="game-list">
+
           <a
             class="game-item active"
             href="#dream-cat"
@@ -472,10 +453,13 @@
           <button class="game-item" type="button" disabled>
             Coming Soon
           </button>
+
         </div>
+
       </nav>
 
       <section class="studio-information">
+
         <div class="sidebar-label">About Our Studio</div>
 
         <p>
@@ -492,21 +476,29 @@
         >
           Business Enquiries ↗
         </a>
+
       </section>
+
     </aside>
 
     <main class="content" id="dream-cat">
 
-      <div class="eyebrow">Our First Game · Available Now</div>
+      <div class="eyebrow">
+        Our First Game · Available Now
+      </div>
 
-      <div class="artwork" aria-label="Dream Cat artwork coming soon">
-        <div class="artwork-placeholder">
-          <div class="symbol" aria-hidden="true">✦</div>
-          <span>Artwork TBA</span>
-        </div>
+      <div class="artwork">
+        <img
+          src="assets/DC_ConceptArt.png"
+          alt="Dream Cat: First Dream — A sleeping orange cat surrounded by floating islands, celestial ruins and a mysterious purple dreamscape."
+          width="1648"
+          height="928"
+          fetchpriority="high"
+        >
       </div>
 
       <section class="game-information">
+
         <h2>Dream Cat: First Dream</h2>
 
         <p class="description">
@@ -517,6 +509,7 @@
         </p>
 
         <div class="store-section">
+
           <a
             class="store-button"
             href="https://apps.apple.com/app/id6835035563"
@@ -526,6 +519,7 @@
             <small>Download on the</small>
             <strong>App Store ↗</strong>
           </a>
+
         </div>
 
         <div class="rule"></div>
@@ -534,13 +528,19 @@
           <a href="privacy.html">Privacy Policy ↗</a>
           <a href="support.html">Contact / Support ↗</a>
         </div>
+
       </section>
 
     </main>
 
     <footer>
-      <span>© <span id="year">2026</span> Raining Star Labs LLC</span>
+
+      <span>
+        © <span id="year">2026</span> Raining Star Labs LLC
+      </span>
+
       <span lang="zh">一家献给雨欣的公司</span>
+
     </footer>
 
   </div>
