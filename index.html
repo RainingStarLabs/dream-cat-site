@@ -4,19 +4,20 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#30343B">
-  <meta name="description" content="Raining Star Labs is an independent game studio. Discover Dream Cat: First Dream.">
+  <meta name="theme-color" content="#080C1A">
+  <meta name="description" content="Raining Star Labs LLC is an independent game development and publishing studio. Discover Dream Cat: First Dream, available on iOS.">
   <title>Raining Star Labs | Independent Game Studio</title>
 
   <style>
     :root {
-      --gunmetal: #30343B;
+      --midnight: #080C1A;
+      --surface: #11182A;
       --purple: #30243F;
-      --green: #244C3C;
-      --green-light: #78A68A;
-      --white: #EAE8E5;
-      --muted: #AAA6B0;
-      --border: #4C4854;
+      --silver: #C4CBE2;
+      --silver-light: #E1E5F2;
+      --white: #EAEAF5;
+      --muted: #8995B3;
+      --border: #303A50;
     }
 
     * {
@@ -30,7 +31,7 @@
     body {
       margin: 0;
       min-height: 100vh;
-      background: var(--gunmetal);
+      background: var(--midnight);
       color: var(--white);
       font-family: -apple-system, BlinkMacSystemFont,
         "Segoe UI", Helvetica, Arial, sans-serif;
@@ -66,27 +67,29 @@
     }
 
     .brand {
-      margin-bottom: 90px;
+      margin-bottom: 55px;
     }
 
     .brand h1 {
       margin: 0;
-      font-size: clamp(25px, 2.8vw, 36px);
-      font-weight: 500;
-      letter-spacing: -1.4px;
-      line-height: 1.2;
+    }
+
+    .brand-logo {
+      display: block;
+      width: min(260px, 100%);
+      height: auto;
     }
 
     .brand p {
-      margin: 12px 0 0;
-      font-size: 12px;
+      margin: 16px 0 0;
+      font-size: 11px;
       letter-spacing: 2.2px;
       text-transform: uppercase;
       color: var(--muted);
     }
 
     .sidebar-label {
-      margin-bottom: 25px;
+      margin-bottom: 20px;
       font-size: 10px;
       letter-spacing: 2.5px;
       text-transform: uppercase;
@@ -129,7 +132,7 @@
     }
 
     .game-item.active::before {
-      background: var(--green-light);
+      background: var(--silver);
     }
 
     .game-item:not(:disabled):hover,
@@ -139,19 +142,47 @@
     }
 
     .game-item:not(:disabled):hover::before {
-      background: var(--green-light);
+      background: var(--silver);
       height: 28px;
     }
 
-    .game-item:focus-visible,
-    .links a:focus-visible {
-      outline: 2px solid var(--green-light);
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--silver);
       outline-offset: 5px;
     }
 
     .game-item:disabled {
       cursor: default;
       opacity: 0.43;
+    }
+
+    /* STUDIO INFORMATION */
+
+    .studio-information {
+      margin-top: 42px;
+      padding-top: 28px;
+      border-top: 1px solid var(--border);
+    }
+
+    .studio-information p {
+      max-width: 290px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.85;
+    }
+
+    .business-link {
+      display: inline-block;
+      margin-top: 18px;
+      color: var(--silver);
+      font-size: 12px;
+      transition: color 200ms ease;
+    }
+
+    .business-link:hover {
+      color: var(--white);
     }
 
     /* MAIN CONTENT */
@@ -167,7 +198,7 @@
       align-items: center;
       gap: 12px;
       margin-bottom: 23px;
-      color: var(--green-light);
+      color: var(--silver);
       font-size: 10px;
       letter-spacing: 2.5px;
       text-transform: uppercase;
@@ -177,7 +208,7 @@
       content: "";
       width: 24px;
       height: 1px;
-      background: var(--green-light);
+      background: var(--silver);
     }
 
     .artwork {
@@ -188,9 +219,9 @@
       aspect-ratio: 16 / 9;
       background: linear-gradient(
         145deg,
-        #363041 0%,
+        #252237 0%,
         var(--purple) 60%,
-        #292A35 100%
+        #171D30 100%
       );
       border: 1px solid var(--border);
       border-radius: 3px;
@@ -199,7 +230,7 @@
 
     .artwork-placeholder {
       text-align: center;
-      color: #9A91A5;
+      color: #AAA2BC;
     }
 
     .artwork-placeholder .symbol {
@@ -231,10 +262,45 @@
     .description {
       max-width: 540px;
       margin: 0;
-      color: #C5C0CA;
+      color: var(--silver);
       font-size: 15px;
       line-height: 1.9;
       font-weight: 300;
+    }
+
+    /* APP STORE */
+
+    .store-section {
+      margin-top: 28px;
+    }
+
+    .store-button {
+      display: inline-flex;
+      flex-direction: column;
+      gap: 3px;
+      padding: 12px 25px;
+      background: var(--surface);
+      border: 1px solid var(--silver);
+      border-radius: 4px;
+      color: var(--silver-light);
+      transition: background 250ms ease,
+        transform 250ms ease;
+    }
+
+    .store-button:hover {
+      background: #202B43;
+      transform: translateY(-2px);
+    }
+
+    .store-button small {
+      font-size: 10px;
+      letter-spacing: 0.8px;
+    }
+
+    .store-button strong {
+      font-size: 19px;
+      font-weight: 500;
+      letter-spacing: 0.3px;
     }
 
     .rule {
@@ -250,7 +316,7 @@
     }
 
     .links a {
-      color: #B9D0C0;
+      color: var(--silver);
       font-size: 12px;
       letter-spacing: 0.3px;
       transition: color 200ms ease, transform 200ms ease;
@@ -271,7 +337,7 @@
       gap: 12px;
       padding-top: 24px;
       border-top: 1px solid var(--border);
-      color: #97929D;
+      color: var(--muted);
       font-size: 11px;
       letter-spacing: 0.4px;
     }
@@ -304,7 +370,7 @@
         display: flex;
         flex-direction: column;
         gap: 45px;
-        padding: 40px 7% 25px;
+        padding: 35px 7% 25px;
       }
 
       .sidebar {
@@ -312,11 +378,11 @@
       }
 
       .brand {
-        margin-bottom: 45px;
+        margin-bottom: 35px;
       }
 
-      .brand h1 {
-        font-size: 30px;
+      .brand-logo {
+        width: min(220px, 100%);
       }
 
       .game-list {
@@ -326,6 +392,15 @@
       .game-item {
         min-height: 42px;
         font-size: 14px;
+      }
+
+      .studio-information {
+        margin-top: 28px;
+        padding-top: 22px;
+      }
+
+      .studio-information p {
+        max-width: 100%;
       }
 
       .content {
@@ -357,7 +432,13 @@
 
     <aside class="sidebar">
       <header class="brand">
-        <h1>Raining Star Labs</h1>
+        <h1>
+          <img
+            class="brand-logo"
+            src="assets/RainingStarLogo.png"
+            alt="Raining Star Labs"
+          >
+        </h1>
         <p>Independent Game Studio</p>
       </header>
 
@@ -365,14 +446,13 @@
         <div class="sidebar-label">Our Games</div>
 
         <div class="game-list">
-          <button
+          <a
             class="game-item active"
-            type="button"
+            href="#dream-cat"
             aria-current="page"
-            aria-controls="dream-cat"
           >
             Dream Cat: First Dream
-          </button>
+          </a>
 
           <button class="game-item" type="button" disabled>
             Coming Soon
@@ -383,11 +463,30 @@
           </button>
         </div>
       </nav>
+
+      <section class="studio-information">
+        <div class="sidebar-label">About Our Studio</div>
+
+        <p>
+          Raining Star Labs LLC is an independent game
+          development and publishing studio based in
+          Arizona, USA. We create distinctive interactive
+          experiences through artistic identity,
+          innovative gameplay and meaningful storytelling.
+        </p>
+
+        <a
+          class="business-link"
+          href="mailto:yoo.ozawa@rainingstarlabs.com"
+        >
+          Business Enquiries ↗
+        </a>
+      </section>
     </aside>
 
     <main class="content" id="dream-cat">
 
-      <div class="eyebrow">Our First Game</div>
+      <div class="eyebrow">Our First Game · Available Now</div>
 
       <div class="artwork" aria-label="Dream Cat artwork coming soon">
         <div class="artwork-placeholder">
@@ -406,6 +505,18 @@
           How far will you go before waking up?
         </p>
 
+        <div class="store-section">
+          <a
+            class="store-button"
+            href="https://apps.apple.com/app/id6835035563"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <small>Download on the</small>
+            <strong>App Store ↗</strong>
+          </a>
+        </div>
+
         <div class="rule"></div>
 
         <div class="links">
@@ -417,8 +528,8 @@
     </main>
 
     <footer>
-      <span>© <span id="year">2026</span> Raining Star Labs</span>
-      <span>一家献给雨欣的公司</span>
+      <span>© <span id="year">2026</span> Raining Star Labs LLC</span>
+      <span lang="zh">一家献给雨欣的公司</span>
     </footer>
 
   </div>
